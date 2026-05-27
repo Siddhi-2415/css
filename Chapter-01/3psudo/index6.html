@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+p::first-letter {
+    font-size: 3em;
+    font-weight: bold;
+    color: #007bff;
+    float: left;
+    margin-right: 0.1em;
+    line-height: 1;
+}
+p::first-line {
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    color: #007bff;
+}
+
+::selection {
+    background-color: #ddff00;
+    color: white;
+}
+
+code::selection {
+    background-color: #28a745;
+    color: white;
+}
+
+
+
+
+/* CSS */
+.tip {
+    position: relative;
+    cursor: help;
+}
+
+
+.tip::after {
+    content: attr(data-text);   /* reads from HTML attribute */
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+
+.tip:hover::after {
+    opacity: 1;              /* shows tooltip on hover */
+}
+
+ol li::marker {
+    color: red;
+}
+    </style>
+</head>
+<body>
+    
+    <span class="tip" data-text="This is a tooltip!">Hover me</span>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur nam sint aliquam voluptatem rerum nihil quam quasi sit placeat, autem magni perferendis numquam molestias enim labore eligendi harum velit animi?</p>
+
+
+<ol>
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+</ol>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            transition: 12s;
+            height: 50vh;
+            width: 50vw;
+            background-color: rebeccapurple;
+            animation: gobtn 10s infinite;
+            
+        }
+
+        @keyframes gobtn {
+
+            0%{
+               transform: translateX(10px);
+            }
+            25%{
+                transform: translateX(100px);
+            }
+            50%{
+                background-color: antiquewhite;
+                transform: rotateZ(120deg)
+
+
+            }
+            75%{
+                background-color: yellow;
+                transform: translateX(200px);
+
+                }
+            100%{
+                background-color: rebeccapurple;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    
+    <button>Click</button>
+
+    <div></div>
+</body>
+</html>

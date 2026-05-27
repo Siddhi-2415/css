@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* input:disabled{
+            background-color: lightgray;
+        }
+         input:enabled{
+            background-color: lightblue;
+        }
+         input:focus{
+            background-color: lightgreen;
+        } */
+       /* input:checked {
+        background-color: lightblue;
+    }
+        input:invalid{
+            background-color: lightcoral;
+            
+        } */
+        /* form:has(input:invalid) {
+    border: 2px solid red;
+}
+    input:invalid {
+    border: 2px solid red;
+    } */
+
+        input:invalid{
+            border: 2px solid red;
+        }
+        input[type="email"]::placeholder {
+    color: pink;
+    font-style: italic;
+}
+
+
+
+    </style>
+</head>
+<body>
+    
+
+
+    <form >
+        <input type="text" name="name" placeholder="Enter your name">
+        <input type="email" name="email" placeholder="Enter your email">
+        <input type="password" name="password" placeholder="Enter your password" disabled>
+        <input type="checkbox" name="" id="">
+        <button type="submit">Submit</button>
+
+    </form><br>
+
+        <input type="email">
+</body>
+</html>

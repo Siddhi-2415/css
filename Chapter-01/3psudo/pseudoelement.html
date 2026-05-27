@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1::before {
+    content: '★ ';   /* the star text */
+    color: gold;
+}
+/* a::after { */
+    /* content: ' →'; */
+    /* color: #007bff; */
+/* } */
+.divider::before,
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+    </style>
+</head>
+<body>
+    <h1>My Heading</h1>
+    <a href="#">My Link</a>
+
+    <div class="divider">Section Title</div>
+    <p>Content goes here...</p>
+    
+
+</body>
+</html>

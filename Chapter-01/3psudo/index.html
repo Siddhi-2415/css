@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        /* tr:first-child {
+            background-color: #e6f7ff;
+        }
+        tr:last-child {
+            background-color: #e6f7ff;
+        } */
+         tr:nth-child(even) {
+             background-color: #f9f9f9;
+            background-color: #e2ea86;
+        }
+        tr:nth-child(n+2):nth-child(-n+5) {font-weight: bold;}
+        /* p:nth-of-type(3n) {
+            color: red;
+            font-size: 20px;} */
+
+           
+/* } */
+
+    </style>
+</head>
+<body>
+    
+    <div>
+        <table>
+            
+            <thead>
+                <tr>
+                    <th>sr</th>
+                    <th>name</th>
+                    <th>Class</th>
+                    <th>Persontage</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>John Doe</td>
+                    <td>10th Grade</td>
+                    <td>85%</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Jane Smith</td>
+                    <td>11th Grade</td>
+                    <td>92%</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Emily Johnson</td>
+                    <td>12th Grade</td>
+                    <td>88%</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Michael Brown</td>
+                    <td>10th Grade</td>
+                    <td>79%</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Sarah Davis</td>
+                    <td>11th Grade</td>
+                    <td>95%</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>David Wilson</td>
+                    <td>12th Grade</td>
+                    <td>82%</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+
+
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+        <p>Lorem ipsum dolor sit amet consectetur </p>
+        <p>Lorem ipsum<b> dolor sit </b>amet consectetur </p>
+    </div>
+</body>
+</html>

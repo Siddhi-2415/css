@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* p::first-letter { */
+    /* font-size: 3em; */
+    /* font-weight: bold; */
+    /* color: #007bff; */
+    /* float: left; */
+    /* margin-right: 0.1em; */
+    /* line-height: 1; */
+
+    p::first-line {
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    color: #007bff;
+}
+
+li::marker {
+    color: #007bff;
+    font-weight: bold;
+}
+
+
+ol li::marker {
+    color: orange;
+}
+
+input::placeholder {
+    color: #aaa;
+    font-style: italic;
+}
+
+
+/* Make placeholder fade when focused */
+input:focus::placeholder {
+    color: #ccc;
+}
+
+
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur tincidunt. Curabitur at felis a enim efficitur commodo.</p>
+    <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Sed at ligula a nunc efficitur tincidunt.</p>
+    <ol>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    <input type="text" placeholder="Enter your name...">    
+</body>
+</html>

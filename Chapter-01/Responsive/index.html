@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+ 	width:400px;
+ 	background:red;
+ }
+
+ @media(min-width:768px) and (max-width:1024px){
+
+ 	.box{
+     	width:100%;
+     	background:blue;
+ 	}
+
+ }
+ @media (min-resolution: 2dppx) {
+    body{
+        background-color: rgba(0, 0, 255, 0.622);
+    }
+}
+
+    </style>
+</head>
+<body>
+    
+    <div class="box">
+ 	Responsive Box
+ </div>
+</body>
+</html>

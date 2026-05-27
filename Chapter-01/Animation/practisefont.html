@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 { font-size: 32px; }
+ 
+/* Relative to root — scales with browser preferences */
+body { font-size: 1rem; }    /* 16px (default root) */
+h1   { font-size: 2.5rem; }  /* 40px */
+h2   { font-size: 1.75rem; } /* 28px */
+ 
+/* Fluid — scales with viewport, clamped between min/max */
+h1 { font-size: clamp(1.5rem, 5vw, 3rem); }
+/* Min: 24px, preferred: 5% of viewport, max: 48px */
+
+p  	{ font-weight: normal; }  /* Same as 400 */
+strong { font-weight: bold; } 
+.ligatures	{ font-variant-ligatures: common-ligatures; } /* fi, fl → fi fl */
+   /* Same as 700 */
+   p { line-height: 500px; }
+h1{
+  text-decoration-line:      underline;
+  text-decoration-style: 	dotted;
+  text-decoration-color: 	tomato;
+  text-decoration-thickness: 2px;
+  text-underline-offset:     4px;      /* Gap between text and underline */
+}
+
+
+    </style>
+</head>
+<body>
+    <h1>Hello Sweetheart</h1>
+    <h2>Good Morning</h2>
+    <p>This is my first program you know that </p>
+    <fancy>Siddhi Bhosale</fancy>
+</body>
+</html>
